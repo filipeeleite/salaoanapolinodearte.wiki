@@ -24,11 +24,10 @@ Bom, daqui se tem estas divisões:
 - **Edições anteriores** - ``edicoes-anteriores.html``
 
 Em cada página, cada bloco que agrupa suas informações específicas, é uma ``<div>``  que está sendo identificada com classe, como por exemplo ``.main-ed-anteriores``.
+![](https://github.com/filipeeleite/salaoanapolinodearte/blob/main/demo/exemplo_de_bloco.png)
 
 O layout, onde cada bloco se posiciona e ocupa, no projeto está sendo declarado por meio de ``grid-areas``, alterando no ``.css``específico de cada página para se trocar a posição algum bloco.
 
 Tem-se em consideração que as páginas reajam entre estas medidas:
 - De 320 pixels a 640 pixels ---> ambiente "mobile"
 - De 640 pixels para mais ---> ambiente "desktop"
-
-Esta página informativa será sempre atualizada.
