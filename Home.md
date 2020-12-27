@@ -12,7 +12,7 @@ O site tem seu conteúdo dividido em dois contextos:
 
 Apenas uma página está sendo prioritária para edições anteriores.
 
-As outras, se subdividem para o que o visitante se interessa atualmente:
+As outras, foram subdivididas para o que o visitante se interessa atualmente:
 - Conhecer
 - Se informar mais e,
 - Se inscrever e se informar sobre esta etapa
