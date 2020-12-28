@@ -33,16 +33,15 @@ Bom, daqui se tem estas divisões:
 > Edições anteriores:
 - **Edições anteriores** - ``edicoes-anteriores.html``
 
-### 1.2 Páginas estáticas destas divisões:
-- [``index.html``](https://salaoanapolinodearte.netlify.app/) > Apresentação da edição atual e informações
-- [``mais-informacoes.html``](https://salaoanapolinodearte.netlify.app/mais-informacoes.html) > Página complementar à inicial
-- [``ìnscricao.html``](https://salaoanapolinodearte.netlify.app/inscricao.html) > Página de inscrição: Introdução ao processo e o sistema de inscrição em si
-- [``edicoes-anteriores.html``](https://salaoanapolinodearte.netlify.app/edicoes-anteriores.html) > Histórico das edições, Link p/ todos os catálogos anteriores (.pdf)
+### 1.2 Páginas estáticas destas divisões e suas conexões:
 
-#### Conexão entre estas páginas no site:
 ![](https://github.com/filipeeleite/salaoanapolinodearte/blob/main-js/demo/Conexao%20entre%20as%20paginas.jpg)
 
-### 1.3. Divisões Internas nas páginas (subdivisões)
+### 1.3 Header - Conexões entre as páginas:
+
+![](https://github.com/filipeeleite/salaoanapolinodearte/blob/main-js/demo/readme_1%20-%20conexao%20entras%20paginas.jpg)
+
+### 1.4. Divisões Internas nas páginas (subdivisões)
 Em cada página, cada bloco que agrupa suas informações específicas, é uma ``<div>``  que está sendo identificada com uma classe, como por exemplo ``.main-ed-anteriores``.
 
 ![](https://github.com/filipeeleite/salaoanapolinodearte/blob/main/demo/exemplo_de_bloco.png)
