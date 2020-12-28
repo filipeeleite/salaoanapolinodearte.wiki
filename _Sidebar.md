@@ -1,1 +1,1 @@
-[Versão hospedada de testes](https://bit.ly/salaoanapolino-testes)
+[Versão hospedada de testes](https://salaoanapolinotestes.netlify.app)
