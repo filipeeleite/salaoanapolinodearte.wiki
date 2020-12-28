@@ -6,6 +6,18 @@ Bem vindo à wiki do projeto do site do Salão Anapolino de Arte!
 
 Aqui está sendo abordado sobre a organização do site, como tudo está sendo planejado e construído, inclusive suas informações técnicas.
 
+***
+# Índice:
+- [1. Organização](#1-organiza%C3%A7%C3%A3o)
+- [1.1. Divisões Principais do Site](#11-divis%C3%B5es-principais-do-site)
+- [1.2. Páginas estáticas e sua conexões](#12-p%C3%A1ginas-est%C3%A1ticas-destas-divis%C3%B5es-e-suas-conex%C3%B5es)
+- [1.3. Header - conexões entre as páginas](#13-header---conex%C3%B5es-entre-as-p%C3%A1ginas)
+- [1.4. Divisões internas nas páginas](#14-divis%C3%B5es-internas-nas-p%C3%A1ginas-subdivis%C3%B5es)
+- [2. Espaços disponíveis para as páginas](#2-espa%C3%A7os-dispon%C3%ADveis-para-as-p%C3%A1ginas)
+- [3. Folhas de estilo](#3-folhas-de-estilo--css-)
+- [3.1. Folhas de estilo específicas](#31-folhas-de-estilo-espec%C3%ADficas)
+***
+
 ## 1) Organização:
 
 Este site foi estruturado para ter a menor quantidade de páginas possíveis, justamente para se ter um menu limpo, com o mínimo de opções, e que suas páginas sejam organizadas por função.
