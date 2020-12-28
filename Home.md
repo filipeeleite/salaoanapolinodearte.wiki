@@ -17,6 +17,8 @@ Aqui está sendo abordado sobre a organização do site, como tudo está sendo p
 - [3. Folhas de estilo](#3-folhas-de-estilo--css-)
 - [3.1. Folhas de estilo específicas](#31-folhas-de-estilo-espec%C3%ADficas)
 ***
+# Panorama Geral:
+![](https://dl.dropbox.com/s/jm9zh9d6ia01mo3/mobile%20e%20desktop.jpg)
 
 ## 1) Organização:
 
