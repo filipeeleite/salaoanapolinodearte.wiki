@@ -92,18 +92,19 @@ Tem-se em consideração que as páginas reajam entre estas medidas:
 - De 640 pixels para mais ---> ambiente "desktop"
 
 
-### 3. Folhas de estilo:
+### 3. Folhas de estilo ( /css/ ):
 > Comuns a todas as páginas:
-- [header.css](/css/header.css) > Regras de estilo referentes ao menu no topo
-- [tipografia.css](/css/tipografia.css) > Tipografia do site todo
-- [main.css](/css/main.css) > Design e funcionalidade geral da aplicação, grid do main
-- [footer.css](/css/footer.css) > Design e funcionalidades do footer
+- ``header.css`` > Regras de estilo referentes ao menu no topo
+- ``tipografia.css``: > Tipografia presente em todo site, seu estilo padrão.
+O estilo específico em cada página está declarado no começo do ``.css`` da página em questão.
+- ``main.css`` > Layout dos elementos e funcionalidade geral da aplicação, e ``grid-areas`` geral
+- ``footer.css`` > Design e funcionalidades do rodapé (logomarcas)
    
 #### 3.1 Folhas de estilo específicas:
-- [index.css](/css/index.css) > Página Inicial (e seu grid template areas)
-- [mais-informacoes.css](/css/mais-informacoes.css) > Página Mais Informações (e seu grid template areas)
-- [Inscrever.css](/css/inscrever.css) > Página Inscrever (e seu grid template areas)
-- [edicoes-anteriores.css](/css/edicoes-anteriores.css) > Página Edições Anteriores
-- [grid-areas-ed-anteriores.css](/css/grid-areas-ed-anteriores.css) > Grids da página Edições Anteriores
+- ``index.css`` > ,Layout específico da página (e ``grid-areas``)
+- ``mais-informacoes.css`` > Layout específico da página (e ``grid-areas``)
+- ``Inscrever.css`` > Layout específico da página (e ``grid-areas``)
+- ``edicoes-anteriores.css`` > Página Edições Anteriores
+- ``grid-areas-ed-anteriores.css`` > Layout específico das seções na página Edições Anteriores (``grid-areas``)
 
-- [icones.css](/css/icones.css) > Animações e hover dos ícones de catálogos e arquivos
+- ``icones.css`` > Animações e hover dos ícones de catálogos e arquivos
